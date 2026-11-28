@@ -534,5 +534,9 @@
  "2026-11": {
   "chart": "filing",
   "source": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin"
+ },
+ "2026-12": {
+  "chart": "filing",
+  "source": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin"
  }
 }
